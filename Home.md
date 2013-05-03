@@ -1,5 +1,9 @@
 ## Setup
 
+### NOTE
+
+This is super experimental stuff. The `master` branch may work or it may not. And the instructions here may apply or may not. If you are super keen to see what's cooking, get in touch.
+
 ### Clone
 
     $ git clone --recursive https://github.com/yeban/afra.git
