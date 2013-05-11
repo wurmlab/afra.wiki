@@ -6,7 +6,7 @@ This is super experimental stuff. The `master` branch may work or it may not. An
 
 ### Clone
 
-    $ git clone --recursive https://github.com/yeban/afra.git
+    $ git clone https://github.com/yeban/afra.git
 
 ### Dependencies
 
