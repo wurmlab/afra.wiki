@@ -26,3 +26,7 @@ NOTE: Importing annotations can take a lot of time depending on the size of the 
 ### Run
 
     $ rackup -I lib
+
+NOTE: Due to a [bug in DataMapper] migration fails the very first time it is run. So the first time Afra is run it will error out with a stack trace. Just launch Afra again and things will work just fine.
+
+[1]: https://github.com/datamapper/dm-migrations/issues/25
