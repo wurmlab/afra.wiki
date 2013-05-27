@@ -19,7 +19,7 @@ This is super experimental stuff. The `master` branch may work or it may not. An
 
 ### Importing annotations
 
-    $ ruby -I lib -r afra -e 'p Afra.new.import("./data/gff/Si_gnF_scaffold02694.gff")'
+    $ ruby -I lib -r afra -e 'p Afra.new.import_gff3("./data/gff/Si_gnF_scaffold02694.gff")'
 
 NOTE: Importing annotations can take a lot of time depending on the size of the GFF3 file and your computer. The test GFF3 file (used above) with some 68k annotations takes around 15 minutes on my MacMini 2.37, 8GB DDR3 RAM, SSD HD.
 
