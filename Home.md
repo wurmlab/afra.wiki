@@ -15,7 +15,7 @@
     $ cd afra
     $ gem install bundler
     $ bundle install
-    $ cd app/src
+    $ cd app
     $ npm install -g bower
     $ bower install
 
