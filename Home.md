@@ -24,6 +24,7 @@
 ### Importing annotations
 
     $ bin/maker2jbrowse -o data/jb data/ev/Si_gnF_scaffold02694.gff
+    $ bin/generate-names.pl -o data/jb
 
 ### Run
 
