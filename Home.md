@@ -14,12 +14,7 @@
 ... for the rest
 
     $ cd afra
-    $ ./setup.sh
-    $ gem install bundler
-    $ bundle install
-    $ cd app
-    $ npm install -g bower
-    $ bower install
+    $ rake bootstrap
 
 ### Importing annotations
 
@@ -30,7 +25,7 @@
 
 Copy `env.yml.example` and set `facebook_app_id` and `facebook_app_secret` and `session_secret` (this can be any string). 
 
-    $ rackup -I lib
+    $ rackup -I src/ruby2
 
 ~~NOTE: Due to a [bug in DataMapper][1] migration fails the very first time it is run. So the first time Afra is run it will error out with a stack trace. Just launch Afra again and things will work just fine.~~
 
