@@ -24,8 +24,6 @@
 
 Copy `env.yml.example` and set `facebook_app_id` and `facebook_app_secret` and `session_secret` (this can be any string). 
 
-    $ rackup -I ruby2
-
-~~NOTE: Due to a [bug in DataMapper][1] migration fails the very first time it is run. So the first time Afra is run it will error out with a stack trace. Just launch Afra again and things will work just fine.~~
+    $ ruby -r ./app.rb -e 'app.run'
 
 [1]: https://github.com/datamapper/dm-migrations/issues/25
