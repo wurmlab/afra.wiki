@@ -16,14 +16,6 @@
     $ cd afra
     $ rake setup
 
-### Logging
-
-syslog, facility `local0` by default, is used for logging. In `/etc/syslog.conf` add
-
-    local0.*            /var/log/afra.log
-
-and restart syslogd.
-
 ### Importing annotations
 
     $ rake import
