@@ -8,8 +8,8 @@
 
 * Ruby 2.0
 * Perl 5
-* Node & npm (I am using 0.10.5 & 1.3.5 respectively)
-* Postgres   (I am using [Postgres.app](http://postgresapp.com/))
+* Node & npm   (I am using 0.10.5 & 1.3.5 respectively)
+* Postgres 9.3 (I am using [Postgres.app](http://postgresapp.com/))
 
 ... for the rest
 
