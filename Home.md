@@ -24,6 +24,4 @@
 
 Copy `env.yml.example` and set `facebook_app_id` and `facebook_app_secret` and `session_secret` (this can be any string). 
 
-    $ ruby -r ./app.rb -e 'app.run'
-
-[1]: https://github.com/datamapper/dm-migrations/issues/25
+    $ ruby -r ./server.rb -e 'Server.new.start'
