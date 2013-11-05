@@ -14,9 +14,13 @@
 ... for the rest
 
     $ cd afra
-    $ rake setup
+    $ rake
 
-### Importing annotations
+### Prepare Postgres
+
+    ruby -r ./app.rb -e 'App.new.migrate'
+
+### Import annotations
 
     $ rake import
 
