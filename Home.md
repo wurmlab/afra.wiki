@@ -20,6 +20,10 @@
 
     $ ruby -r ./app.rb -e 'App.migrate'
 
+### Format GFF to JBrowse
+
+    $ ruby -r ./app.rb -e 'App.gff2jbrowse
+
 ### Import annotations
 
     $ ruby -r ./app.rb -e 'App.register_features'
