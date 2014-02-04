@@ -40,7 +40,7 @@ Should be pre-installed on your system.
 
 `n` is prescribed to facilitate troubleshooting possible issues with Node setup. You can use `nvm`, etc.
  
-Recent releases of Node ships with npm.
+Recent releases of Node ships with npm which is required to setup and run Afra. If you install Node from your package manager, you may have to install npm separately.
 
 ```
 $ wget -c https://github.com/visionmedia/n/archive/1.2.1.tar.gz
