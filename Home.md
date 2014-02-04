@@ -16,7 +16,7 @@ TODO
 
 #### Mac
 
-Use [Postgres.app](http://postgresapp.com/))
+Use [Postgres.app](http://postgresapp.com/)
 
 #### Linux (Debian)
 
