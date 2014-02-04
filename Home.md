@@ -32,7 +32,7 @@ $ sudo make install
 
 ### Perl 5
 
-Shouldn't need to do anything.
+Should be pre-installed on your system.
 
 ### Node & npm   (I am using 0.10.5 & 1.3.5 respectively)
 
@@ -42,7 +42,7 @@ TODO
 
 #### Mac
 
-Use [Postgres.app](http://postgresapp.com/)
+Use [Postgres.app](http://postgresapp.com/).
 
 #### Linux (Debian)
 
