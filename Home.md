@@ -34,9 +34,17 @@ $ sudo make install
 
 Should be pre-installed on your system.
 
-### Node & npm   (I am using 0.10.5 & 1.3.5 respectively)
+### Node & npm
 
-TODO
+`n` is prescribed to facilitate troubleshooting possible issues with Node setup. You can use `nvm`, etc.
+ 
+```
+$ wget -c https://github.com/visionmedia/n/archive/1.2.1.tar.gz
+$ tar xvf 1.2.1.tar.gz
+$ cd n-1.2.1
+$ sudo make install
+$ sudo n latest
+```
 
 ### Postgres 9.3
 
