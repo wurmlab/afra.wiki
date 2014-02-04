@@ -4,6 +4,8 @@
 
 `ruby-install`, `chruby` and `chgems` is prescribed so as to facilitate troubleshooting potential issue with Ruby setup. You can use `rbenv`, etc. as well.
 
+Ruby 2.x ships with RubyGems 2.x and Rake 10.x which are required to setup and run Afra. If you install Ruby from your package manager, you may have to install RubyGems and Rake separately.
+
 ```
 # install ruby-install (https://github.com/postmodern/ruby-install).
 $ cd
@@ -34,10 +36,12 @@ $ sudo make install
 
 Should be pre-installed on your system.
 
-### Node & npm
+### Node 0.11.11
 
 `n` is prescribed to facilitate troubleshooting possible issues with Node setup. You can use `nvm`, etc.
  
+Recent releases of Node ships with npm.
+
 ```
 $ wget -c https://github.com/visionmedia/n/archive/1.2.1.tar.gz
 $ tar xvf 1.2.1.tar.gz
