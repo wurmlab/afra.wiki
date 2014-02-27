@@ -54,7 +54,7 @@ $ sudo n latest
 
 #### Mac
 
-Use [Postgres.app](http://postgresapp.com/).
+    $ brew install postgresql
 
 #### Linux (Debian)
 
