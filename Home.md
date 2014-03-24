@@ -56,6 +56,10 @@ $ sudo n latest
 
     $ brew install postgresql
 
+You may have to separately install `libpqxx`.
+
+    $ brew install libpqxx
+
 #### Linux (Debian)
 
     $ sudo aptitude install postgresql-9.3
