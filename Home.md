@@ -60,6 +60,10 @@ You may have to separately install `libpqxx`.
 
     $ brew install libpqxx
 
+Then,
+
+    $ createdb `whoami`
+
 #### Linux (Debian)
 
     $ sudo aptitude install postgresql-9.3
