@@ -76,7 +76,6 @@ Then,
     $ git clone https://github.com/yeban/afra.git
     $ cd afra
     $ rake
-    $ ruby -r ./app.rb -e 'App.migrate'
     $ ruby -r ./app.rb -e 'App.gff2jbrowse'
     $ ruby -r ./app.rb -e 'App.register_features'
     $ ruby -r ./app.rb -e 'App.create_tasks'
