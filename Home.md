@@ -75,10 +75,16 @@ Then,
 
     $ git clone https://github.com/yeban/afra.git
     $ cd afra
+
+    # install dependencies and configure Afra
     $ rake
+
+    # import test data
     $ ruby -r ./app.rb -e 'App.gff2jbrowse'
     $ ruby -r ./app.rb -e 'App.register_features'
     $ ruby -r ./app.rb -e 'App.create_tasks'
 
-
+    # launch Afra server
     $ rake serve
+
+Open http://localhost:9292 in your browser and start curating!
