@@ -82,4 +82,4 @@ Then,
 
 Copy `env.yml.example` and set `facebook_app_id` and `facebook_app_secret` and `session_secret` (this can be any string). 
 
-    $ ruby -r ./app.rb -e 'App.serve'
+    $ rake serve
