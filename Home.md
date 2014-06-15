@@ -80,6 +80,5 @@ Then,
     $ ruby -r ./app.rb -e 'App.register_features'
     $ ruby -r ./app.rb -e 'App.create_tasks'
 
-Copy `env.yml.example` and set `facebook_app_id` and `facebook_app_secret` and `session_secret` (this can be any string). 
 
     $ rake serve
