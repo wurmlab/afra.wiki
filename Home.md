@@ -80,9 +80,7 @@ Then,
     $ rake
 
     # import test data
-    $ ruby -r ./app.rb -e 'App.gff2jbrowse'
-    $ ruby -r ./app.rb -e 'App.register_features'
-    $ ruby -r ./app.rb -e 'App.create_tasks'
+    $ rake import\[data/gene/Solenopsis\ invicta/Si_gnF.gff\]
 
     # launch Afra server
     $ rake serve
