@@ -86,3 +86,85 @@ Then,
     $ rake serve
 
 Open http://localhost:9292 in your browser and start curating!
+
+## Production
+
+Using reverse proxy setup on http://afra.sbcs.qmul.ac.uk with Nginx as the frontend server.
+
+```
+# nginx.conf
+# [...]
+http {
+    include       mime.types;
+    default_type  application/octet-stream;
+
+    sendfile           on;
+
+    keepalive_timeout  65;
+
+    server {
+        listen       80;
+        server_name  localhost;
+
+        location @afra {
+                proxy_redirect off;
+                proxy_read_timeout 180;
+                proxy_intercept_errors on;
+                proxy_set_header   X-Forwarded-Host $host;
+                proxy_set_header   X-Sendfile-Type     X-Accel-Redirect;
+                proxy_set_header   X-Accel-Mapping     /Users/priyam/src/afra/data/jbrowse/=/files/jbrowse/;
+                proxy_pass http://localhost:9292;
+        }
+
+        location /files/jbrowse/ {
+          internal;
+          alias /Users/priyam/src/afra/data/jbrowse/;
+        }
+
+        location / {
+            root   /Users/priyam/src/afra/www;
+            index  index.html;
+            try_files $uri $uri/ @afra;
+        }
+
+        #error_page  404              /404.html;
+
+        # redirect server error pages to the static page /50x.html
+        #
+        error_page   500 502 503 504  /50x.html;
+        location = /50x.html {
+            root   html;
+        }
+    }
+}
+```
+
+```
+# afra.plist
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+        <key>KeepAlive</key>
+        <true/>
+        <key>Label</key>
+        <string>uk.ac.qmul.sbcs.afra</string>
+        <key>ProgramArguments</key>
+        <array>
+                <string>/usr/local/bin/chruby-exec</string>
+                <string>2.1.0</string>
+                <string>--</string>
+                <string>bundle</string>
+                <string>exec</string>
+                <string>rake</string>
+                <string>serve</string>
+        </array>
+        <key>RunAtLoad</key>
+        <true/>
+        <key>UserName</key>
+        <string>priyam</string>
+        <key>WorkingDirectory</key>
+        <string>/Users/priyam/src/afra</string>
+</dict>
+</plist>
+```
