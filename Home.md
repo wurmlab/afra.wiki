@@ -95,12 +95,7 @@ Using reverse proxy setup on http://afra.sbcs.qmul.ac.uk with Nginx as the front
 # nginx.conf
 # [...]
 http {
-    include       mime.types;
-    default_type  application/octet-stream;
-
-    sendfile           on;
-
-    keepalive_timeout  65;
+    sendfile on;
 
     server {
         listen       80;
@@ -125,15 +120,6 @@ http {
             root   /Users/priyam/src/afra/www;
             index  index.html;
             try_files $uri $uri/ @afra;
-        }
-
-        #error_page  404              /404.html;
-
-        # redirect server error pages to the static page /50x.html
-        #
-        error_page   500 502 503 504  /50x.html;
-        location = /50x.html {
-            root   html;
         }
     }
 }
