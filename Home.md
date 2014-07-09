@@ -91,7 +91,7 @@ Open http://localhost:9292 in your browser and start curating!
 
 Using reverse proxy setup on http://afra.sbcs.qmul.ac.uk with Nginx as the frontend server.
 
-```
+```conf
 # nginx.conf
 # [...]
 http {
@@ -125,7 +125,7 @@ http {
 }
 ```
 
-```
+```xml
 # afra.plist
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
