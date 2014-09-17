@@ -1,5 +1,18 @@
 ## Setup
 
+Install [docker][1]. Then:
+```
+cd afra
+docker build -t yeban/afra .
+docker run -t -i -p 9292:9292 afra
+```
+
+[1]: http://docker.io/
+
+***
+
+## Setup (deprecated)
+
 ### Ruby 2.0
 
 `ruby-install`, `chruby` and `chgems` is prescribed so as to facilitate troubleshooting potential issue with Ruby setup. You can use `rbenv`, etc. as well.
