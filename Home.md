@@ -1,4 +1,4 @@
-## Setup
+## Setup (using docker)
 
 Install [docker][1]. Then:
 ```
@@ -11,7 +11,7 @@ docker run -t -i -p 9292:9292 afra
 
 ***
 
-## Setup (deprecated)
+## Setup (without docker)
 
 ### Ruby 2.0
 
