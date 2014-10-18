@@ -96,7 +96,7 @@ Then,
     $ rake
 
     # import test data
-    $ rake import\[data/gene/Solenopsis\ invicta/Si_gnF.gff\]
+    $ rake import\[data/annotations/Solenopsis_invicta/Si_gnF.gff\]
 
     # launch Afra server
     $ rake serve
