@@ -56,6 +56,10 @@ $ apt-get install nodejs
 
 ### Postgres 9.3
 
+It's recommended to install Postgres via your package manager.
+
+[TODO: document additional dependencies]
+
 #### Mac
 
     $ brew install postgresql
@@ -64,16 +68,10 @@ You may have to separately install `libpqxx`.
 
     $ brew install libpqxx
 
-Then,
-
-    $ createdb `whoami`
-
 #### Linux (Debian)
 
     $ sudo aptitude install postgresql-9.3
     $ sudo -u postgres createuser --interactive # when asked, make role superuser
-    $ sudo -u postgres createdb <name of the role used in previous step>
-
 
 ### Afra
 
