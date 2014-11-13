@@ -13,7 +13,7 @@ docker run -t -i -p 9292:9292 afra
 
 ## Setup (without docker)
 
-### Ruby 2.0
+### Ruby 2.1.x
 
 `ruby-install` & `chruby` is prescribed so as to facilitate troubleshooting potential issue with Ruby setup. You can use `rbenv`, etc. as well.
 
@@ -27,7 +27,7 @@ $ tar xvf ruby-install-0.5.0.tar.gz
 $ cd ruby-install-0.5.0/
 $ sudo make install
 
-# install Ruby 2.0
+# install latest stable ruby
 $ sudo ruby-install ruby
 
 # install chruby (https://github.com/postmodern/chruby)
