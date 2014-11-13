@@ -7,9 +7,6 @@ facebook_app_id=<value> facebook_app_secret=<value> docker build -t yeban/afra .
 docker run -t -i -p 9292:9292 afra
 ```
 
-TODO:
-Once FB login is fixed, we will need a way to make keys available inside docker container. I guess the solution will be like `docker run -t -i -p 9292:9292 -e FB_KEY=foobar afra`. But for that Afra will have to read value from env variable.
-
 [1]: http://docker.io/
 
 ***
