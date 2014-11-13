@@ -44,16 +44,14 @@ Should be pre-installed on your system.
 
 ### Node 0.11.11
 
-`n` is prescribed to facilitate troubleshooting possible issues with Node setup. You can use `nvm`, etc.
- 
-Recent releases of Node ships with npm which is required to setup and run Afra. If you install Node from your package manager, you may have to install npm separately.
+NodeJS and node package manager, npm, are is required to setup and run Afra. It's recommended to install them via your package manager. Some package manager will automatically install npm if you install node. Some may not.
 
 ```
-$ wget -c https://github.com/visionmedia/n/archive/1.2.1.tar.gz
-$ tar xvf 1.2.1.tar.gz
-$ cd n-1.2.1
-$ sudo make install
-$ sudo n latest
+# On Mac.
+$ brew install node
+
+# On Debian & Ubuntu
+$ apt-get install nodejs
 ```
 
 ### Postgres 9.3
