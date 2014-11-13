@@ -15,16 +15,16 @@ docker run -t -i -p 9292:9292 afra
 
 ### Ruby 2.0
 
-`ruby-install`, `chruby` and `chgems` is prescribed so as to facilitate troubleshooting potential issue with Ruby setup. You can use `rbenv`, etc. as well.
+`ruby-install` & `chruby` is prescribed so as to facilitate troubleshooting potential issue with Ruby setup. You can use `rbenv`, etc. as well.
 
 Ruby 2.x ships with RubyGems 2.x and Rake 10.x which are required to setup and run Afra. If you install Ruby from your package manager, you may have to install RubyGems and Rake separately.
 
 ```
 # install ruby-install (https://github.com/postmodern/ruby-install).
 $ cd
-$ wget -O ruby-install-0.3.0.tar.gz https://github.com/postmodern/ruby-install/archive/v0.3.0.tar.gz
-$ tar xvf ruby-install-0.3.0.tar.gz
-$ cd ruby-install-0.3.0/
+$ wget -O ruby-install-0.5.0.tar.gz https://github.com/postmodern/ruby-install/archive/v0.5.0.tar.gz
+$ tar xvf ruby-install-0.5.0.tar.gz
+$ cd ruby-install-0.5.0/
 $ sudo make install
 
 # install Ruby 2.0
@@ -32,16 +32,9 @@ $ sudo ruby-install ruby
 
 # install chruby (https://github.com/postmodern/chruby)
 $ cd
-$ wget -O chruby-0.3.7.tar.gz https://github.com/postmodern/chruby/archive/v0.3.7.tar.gz
-$ tar xvf chruby-0.3.7.tar.gz
-$ cd chruby-0.3.7/
-$ sudo make install
-
-# install chgems (https://github.com/postmodern/chgems)
-$ cd
-$ wget -O chgems-0.3.2.tar.gz https://github.com/postmodern/chgems/archive/v0.3.2.tar.gz
-$ tar xvf chgems-0.3.2.tar.gz
-$ cd chgems-0.3.2/
+$ wget -O chruby-0.3.8.tar.gz https://github.com/postmodern/chruby/archive/v0.3.8.tar.gz
+$ tar xvf chruby-0.3.8.tar.gz
+$ cd chruby-0.3.8/
 $ sudo make install
 ```
 
