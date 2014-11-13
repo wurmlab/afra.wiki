@@ -42,9 +42,9 @@ $ sudo make install
 
 Should be pre-installed on your system.
 
-### Node 0.11.11
+### NodeJS
 
-NodeJS and node package manager, npm, are is required to setup and run Afra. It's recommended to install them via your package manager. Some package manager will automatically install npm if you install node. Some may not.
+NodeJS and node package manager, npm, are required to setup and run Afra. It's recommended to install them via your package manager. Some package manager will automatically install npm if you install node. Some may not.
 
 ```
 # On Mac.
@@ -53,6 +53,8 @@ $ brew install node
 # On Debian & Ubuntu
 $ apt-get install nodejs
 ```
+
+My NodeJS and npm versions: 0.10.26 & 1.4.3.
 
 ### Postgres 9.3
 
