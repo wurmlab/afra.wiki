@@ -3,7 +3,7 @@
 Install [docker][1]. Then:
 ```
 cd afra
-docker build -t yeban/afra .
+docker build -e "facebook_app_id=<value>" -e "facebook_app_secret=<value>" -t yeban/afra .
 docker run -t -i -p 9292:9292 afra
 ```
 
