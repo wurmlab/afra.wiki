@@ -60,20 +60,21 @@ My NodeJS and npm versions: 0.10.26 & 1.4.3.
 
 It's recommended to install Postgres via your package manager.
 
-[TODO: document additional dependencies]
+    # On Mac.
+    $ brew install postgresql libpqxx
 
-#### Mac
+    # On Debian / Ubuntu
+    $ sudo aptitude install postgresql-9.3 libpq-dev
 
-    $ brew install postgresql
+#### Configuring
 
-You may have to separately install `libpqxx`.
+See if you can connect to Postgres.
 
-    $ brew install libpqxx
+    $ createdb testdb && dropdb testdb
 
-#### Linux (Debian)
+If the above command fails with error like "Couldn't connect to Postgres", you will have to change `pg_hba.conf`.
 
-    $ sudo aptitude install postgresql-9.3
-    $ sudo -u postgres createuser --interactive # when asked, make role superuser
+    $ sed -i bak 's|\(.*128.*\)md5|\1trust|' <location/of/pg_hba.conf>
 
 ### Afra
 
