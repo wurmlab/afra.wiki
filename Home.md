@@ -9,6 +9,8 @@ $ docker build -t afra .
 $ docker run -t -i -p 9292:9292 afra
 ```
 
+The current docker setup is not meant for production deployment. It's for demo, test, and development only.
+
 [1]: http://docker.io/
 
 ***
