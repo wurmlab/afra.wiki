@@ -2,10 +2,11 @@
 
 Install [docker][1]. Then:
 ```
-cd afra
-# TODO: document adding fb keys via env.yml
-docker build -t yeban/afra .
-docker run -t -i -p 9292:9292 afra
+$ cd afra
+$ cp example.env.yml eny.yml
+# edit env.yml -- add fb app id and secret
+$ docker build -t afra .
+$ docker run -t -i -p 9292:9292 afra
 ```
 
 [1]: http://docker.io/
