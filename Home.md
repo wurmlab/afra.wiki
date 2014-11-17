@@ -80,6 +80,10 @@ If the above command fails with error like "Couldn't connect to Postgres", you w
 
     $ sed -i bak 's|\(.*128.*\)md5|\1trust|' <location/of/pg_hba.conf>
 
+If the above command fails with error like "Couldn't find role '...'", you will have to create a "role" for yourself.
+
+    $ sudo -u postgres createuser --interactive # when asked, make role superuser
+
 ### Afra
 
     $ git clone https://github.com/yeban/afra.git
