@@ -55,7 +55,7 @@ NodeJS and node package manager, npm, are required to setup and run Afra. It's r
 $ brew install node
 
 # On Debian & Ubuntu
-$ apt-get install nodejs
+$ apt-get install nodejs nodejs-legacy npm
 ```
 
 My NodeJS and npm versions: 0.10.26 & 1.4.3.
