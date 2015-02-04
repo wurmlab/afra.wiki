@@ -68,7 +68,7 @@ It's recommended to install Postgres via your package manager.
     $ brew install postgresql libpqxx
 
     # On Debian / Ubuntu
-    $ sudo aptitude install postgresql-9.3 libpq-dev
+    $ sudo aptitude install postgresql-9.3 postgresql-contrib-9.3 libpq-dev
 
 #### Configuring
 
